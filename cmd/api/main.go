@@ -45,7 +45,6 @@ func LoadDBConfig() *DBConfig {
 	}
 }
 
-// ทำเป็น method ของ struct
 func createDSN(cfg *DBConfig) string {
 	return fmt.Sprintf(
 		"host=%s port=%s user=%s password=%s dbname=%s sslmode=disable",
